@@ -1,0 +1,2 @@
+model,mode,best_C,accuracy,precision,recall,f1
+TF-IDF + Logistic Regression,full,1.0,0.695,0.6985743380855397,0.686,0.6922300706357215
