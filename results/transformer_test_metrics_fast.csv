@@ -1,0 +1,2 @@
+model,mode,epochs,max_length,accuracy,precision,recall,f1
+Fine-Tuned BERT Tiny,fast,3,128,0.4775,0.47761194029850745,0.48,0.47880299251870323
